@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&section=header&height=220&color=0:0f172a,50:1d4ed8,100:38bdf8&text=H%20R%20Arya%20Ayyappa%20Halambi&fontColor=ffffff&fontSize=42&fontAlignY=38&animation=fadeIn&desc=Computer%20Science%20%26%20Engineering%20%C2%B7%20BMSCE&descSize=18&descAlignY=60" alt="H R Arya Ayyappa Halambi" width="100%" />
+<img src="header.svg" alt="H R Arya Ayyappa Halambi" width="100%" />
 
 <p align="center">
   <a href="https://github.com/arya-ayyappa-halambi">
@@ -153,5 +153,3 @@ Personal Project · 2025
   <a href="https://github.com/arya-ayyappa-halambi?tab=followers"><img src="https://img.shields.io/github/followers/arya-ayyappa-halambi?label=Followers&style=flat-square&logo=github&logoColor=white&color=1F2937" alt="GitHub followers" /></a>
   <img src="https://komarev.com/ghpvc/?username=arya-ayyappa-halambi&label=Profile+views&color=1d4ed8&style=flat-square" alt="Profile views" />
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=100&color=0:38bdf8,50:1d4ed8,100:0f172a" alt="" width="100%" />
