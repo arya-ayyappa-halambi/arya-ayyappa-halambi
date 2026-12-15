@@ -41,22 +41,17 @@
 </table>
 
 <h2 align="center" id="projects">Projects</h2>
-<p align="center"><sub>Click a project to expand it</sub></p>
 
-<details open>
-<summary><b>Supplementary & Summer Semester Coordination System</b> &nbsp;·&nbsp; <i>in active development</i></summary>
-<br />
+### Supplementary & Summer Semester Coordination System
+*Co-Developer · CSE Department, BMSCE · Team of 4 · Mentor: Dr. Priyanka Chandrashekhar Hiremath · 2026 – Ongoing*
 
-Co-Developer · CSE Department, BMSCE · Team of 4 · Mentor: Dr. Priyanka Chandrashekhar Hiremath
+<img src="https://img.shields.io/badge/Status-In_Active_Development-2563EB?style=flat-square" alt="In active development" />
+<img src="https://img.shields.io/badge/Review-Under_HOD_Review-1F2937?style=flat-square" alt="Under review by the CSE Heads of Department" />
 
 - Built a full-stack platform (FastAPI, SQLAlchemy, React, TypeScript, PostgreSQL/SQLite, Google OR-Tools) with role-based access control for 5 user roles.
 - Designed a three-stage faculty allocation engine driven by preferences and teaching history, with audit-logged manual overrides.
 - Implemented clash-free timetabling, attendance and work-done verification, and PDF/DOCX/Excel report generation.
 - Presented to the CSE Heads of Department and under their review, with suggestions incorporated iteratively. Not yet in departmental use.
-
-<details>
-<summary><i>System overview</i></summary>
-<br />
 
 ```mermaid
 flowchart LR
@@ -67,40 +62,29 @@ flowchart LR
   E --> F["PDF / DOCX / Excel<br/>reports"]
 ```
 
-</details>
+---
 
-</details>
-
-<details>
-<summary><b>Student Academic Cycle Tracking System</b> &nbsp;·&nbsp; <i>Co-Architect</i></summary>
-<br />
-
-CSE Department, BMSCE · 2026
+### Student Academic Cycle Tracking System
+*Co-Architect · CSE Department, BMSCE · 2026*
 
 - Architected an analytics platform for 1,000+ students: OCR ingestion of digital result sheets, automated SGPA/CGPA and backlog computation, and dashboards for faculty and the HOD.
 - Received an official Letter of Acknowledgement from the Head of the CSE Department.
 
-</details>
+---
 
-<details>
-<summary><b>CampusAsthra</b> &nbsp;·&nbsp; <i>Academic Management Platform</i></summary>
-<br />
+### CampusAsthra — Academic Management Platform
+*Personal Project · 2026*
 
-Personal Project · 2026 · [Live prototype](https://campus-asthra-v2.netlify.app)
+<a href="https://campus-asthra-v2.netlify.app"><img src="https://img.shields.io/badge/Live_Prototype-campus--asthra--v2.netlify.app-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Live prototype" /></a>
 
 - Created a VTU-compliant single-page app using Firebase, SheetJS, Llama-3 and client-side Face ID for automated login and attendance tracking.
 
-</details>
+---
 
-<details>
-<summary><b>Hotel Billing & Employee Management System</b> &nbsp;·&nbsp; <i>first independent project</i></summary>
-<br />
+### Hotel Billing & Employee Management System
+*Personal Project · 2025*
 
-Personal Project · 2025
-
-- Developed a Python/Gradio web app with role-based dashboards, file-based storage and a Scikit-Learn linear regression model for booking predictions.
-
-</details>
+- Developed a Python/Gradio web app with role-based dashboards, file-based storage and a Scikit-Learn linear regression model for booking predictions, as a first independent project.
 
 <h2 align="center" id="achievements">Achievements</h2>
 
@@ -139,8 +123,6 @@ Personal Project · 2025
 </p>
 
 <h2 align="center" id="activity">Activity</h2>
-<p align="center"><sub>Generated from my real GitHub contributions and refreshed daily</sub></p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arya-ayyappa-halambi/arya-ayyappa-halambi/output/github-contribution-grid-snake-dark.svg" />
