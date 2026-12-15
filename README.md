@@ -1,75 +1,130 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm H R Arya Ayyappa Halambi</h1>
+<h1 align="center">H R Arya Ayyappa Halambi</h1>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-## 📌 About Me
-- 🎓 Computer Science & Engineering student at **B.M.S. College of Engineering**, Bengaluru, with a First-Year CGPA of **8.95 / 10.0**
-- 💡 Experienced in building full-stack, AI-based and computer-vision applications for academic and civic problems
-- 🛠️ Skilled in Python, FastAPI, React and TypeScript, and familiar with large language models and object-detection tools
-- 🚀 Co-developing the **Supplementary & Summer Semester Coordination System** for the CSE Department (in active development, under review)
-- 🏆 **2nd Place**, Inter-Collegiate Mega Hackathon, as co-developer of "Kavach"
-- 🌱 Keen to build user-focused software and to go deeper into artificial intelligence and machine learning
+<p align="center">
+  <a href="https://github.com/arya-ayyappa-halambi">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1200&color=60A5FA&center=true&vCenter=true&width=760&lines=Computer+Science+%26+Engineering+at+BMSCE;Building+full-stack+and+AI-driven+applications;Co-developing+a+semester+coordination+system+for+the+CSE+Department;Mega+Hackathon+runner-up" alt="Typing SVG" />
+  </a>
+</p>
 
-## 🚀 Projects
+<p align="center">
+  <a href="https://www.linkedin.com/in/arya-ayyappa-halambi"><img src="https://img.shields.io/badge/LinkedIn-arya--ayyappa--halambi-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:aryaayyappahalambi@gmail.com"><img src="https://img.shields.io/badge/Email-aryaayyappahalambi%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://campus-asthra-v2.netlify.app"><img src="https://img.shields.io/badge/Live_Prototype-CampusAsthra-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="CampusAsthra" /></a>
+</p>
 
-### Supplementary & Summer Semester Coordination System
-*Co-Developer · CSE Department, BMSCE · Team of 4 · Mentor: Dr. Priyanka Chandrashekhar Hiremath · 2026 – Ongoing*
-- Status: in active development; presented to the CSE Heads of Department and under their review, with suggestions incorporated iteratively. Not yet in departmental use.
-- Built a full-stack web platform (FastAPI, SQLAlchemy, React, TypeScript, PostgreSQL/SQLite, Google OR-Tools) with secure sign-in and role-based access control for 5 user roles.
-- Designed a three-stage faculty allocation engine driven by faculty preferences and teaching history, with audit-logged manual overrides.
+<p align="center">Builds full-stack, AI-based and computer-vision applications for academic and civic problems.</p>
+
+<table align="center">
+  <tr>
+    <td><b>Education</b></td>
+    <td>B.E. in Computer Science & Engineering, B.M.S. College of Engineering (2025 – Present)<br />First-Year CGPA: 8.95 / 10.0</td>
+  </tr>
+  <tr>
+    <td><b>Focus</b></td>
+    <td>Full-stack development, applied AI and computer vision</td>
+  </tr>
+  <tr>
+    <td><b>Currently building</b></td>
+    <td>Supplementary & Summer Semester Coordination System for the CSE Department</td>
+  </tr>
+  <tr>
+    <td><b>Recognition</b></td>
+    <td>Letter of Acknowledgement from the Head of the CSE Department<br />2nd Place, Inter-Collegiate Mega Hackathon</td>
+  </tr>
+</table>
+
+<h2 align="center">Projects</h2>
+<p align="center"><sub>Click a project to expand it</sub></p>
+
+<details open>
+<summary><b>Supplementary & Summer Semester Coordination System</b> &nbsp;·&nbsp; <i>in active development</i></summary>
+<br />
+
+Co-Developer · CSE Department, BMSCE · Team of 4 · Mentor: Dr. Priyanka Chandrashekhar Hiremath
+
+- Built a full-stack platform (FastAPI, SQLAlchemy, React, TypeScript, PostgreSQL/SQLite, Google OR-Tools) with role-based access control for 5 user roles.
+- Designed a three-stage faculty allocation engine driven by preferences and teaching history, with audit-logged manual overrides.
 - Implemented clash-free timetabling, attendance and work-done verification, and PDF/DOCX/Excel report generation.
+- Presented to the CSE Heads of Department and under their review, with suggestions incorporated iteratively. Not yet in departmental use.
 
-### Student Academic Cycle Tracking System
-*Co-Architect · CSE Department, BMSCE · 2026*
+</details>
+
+<details>
+<summary><b>Student Academic Cycle Tracking System</b> &nbsp;·&nbsp; <i>Co-Architect</i></summary>
+<br />
+
+CSE Department, BMSCE · 2026
+
 - Architected an analytics platform for 1,000+ students: OCR ingestion of digital result sheets, automated SGPA/CGPA and backlog computation, and dashboards for faculty and the HOD.
 - Received an official Letter of Acknowledgement from the Head of the CSE Department.
 
-### CampusAsthra — Academic Management Platform
-*Personal Project · 2026 · [Live prototype](https://campus-asthra-v2.netlify.app)*
+</details>
+
+<details>
+<summary><b>CampusAsthra</b> &nbsp;·&nbsp; <i>Academic Management Platform</i></summary>
+<br />
+
+Personal Project · 2026 · [Live prototype](https://campus-asthra-v2.netlify.app)
+
 - Created a VTU-compliant single-page app using Firebase, SheetJS, Llama-3 and client-side Face ID for automated login and attendance tracking.
 
-### Hotel Billing & Employee Management System
-*Personal Project · 2025*
-- Developed a Python/Gradio web app with role-based dashboards, file-based storage and a Scikit-Learn linear regression model for booking predictions, as a first independent project.
+</details>
 
-## 🏆 Competitive Achievements
-- **Inter-Collegiate Mega Hackathon — 2nd Place** (Mar 13, 2026): co-developed "Kavach", a digital border security and intelligence platform, in a 4-member team using Flask, SQLite, Tesseract OCR, OpenCV and Leaflet.js live telemetry maps.
-- **Hack4SDG Hackathon — PES University** (2026): qualified in the internal round at BMSCE as part of a 4-member team and was selected for the finals at PES University.
+<details>
+<summary><b>Hotel Billing & Employee Management System</b> &nbsp;·&nbsp; <i>first independent project</i></summary>
+<br />
 
-## 📊 GitHub Stats & Trophies
+Personal Project · 2025
+
+- Developed a Python/Gradio web app with role-based dashboards, file-based storage and a Scikit-Learn linear regression model for booking predictions.
+
+</details>
+
+<h2 align="center">Achievements</h2>
+
+<table align="center">
+  <tr>
+    <th align="left">Event</th>
+    <th align="left">Result</th>
+    <th align="left">Year</th>
+  </tr>
+  <tr>
+    <td>Inter-Collegiate Mega Hackathon</td>
+    <td><b>2nd Place</b> · co-developed "Kavach", a border security and intelligence platform (Flask, SQLite, Tesseract OCR, OpenCV, Leaflet.js)</td>
+    <td>2026</td>
+  </tr>
+  <tr>
+    <td>Hack4SDG, PES University</td>
+    <td>Qualified in the BMSCE internal round and selected for the finals</td>
+    <td>2026</td>
+  </tr>
+</table>
+
+<h2 align="center">Tech Stack</h2>
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=arya-ayyappa-halambi&theme=nightowl&hide_border=true&cache_seconds=86400" alt="arya-ayyappa-halambi's GitHub Streak"  />
+  <img src="https://skillicons.dev/icons?i=py,c,ts,react,fastapi,flask,postgres,sqlite,firebase,tensorflow,opencv,git,github&theme=dark&perline=7" alt="Tech stack" />
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=arya-ayyappa-halambi&theme=github-dark&mode=dark" alt="H R Arya Ayyappa Halambi's GitHub Trophies" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-1F2937?style=flat-square" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/YOLO-1F2937?style=flat-square" alt="YOLO" />
+  <img src="https://img.shields.io/badge/ONNX-1F2937?style=flat-square" alt="ONNX" />
+  <img src="https://img.shields.io/badge/Roboflow-1F2937?style=flat-square" alt="Roboflow" />
+  <img src="https://img.shields.io/badge/Tesseract_OCR-1F2937?style=flat-square" alt="Tesseract OCR" />
+  <img src="https://img.shields.io/badge/Llama--3-1F2937?style=flat-square" alt="Llama-3" />
+  <img src="https://img.shields.io/badge/Google_OR--Tools-1F2937?style=flat-square" alt="Google OR-Tools" />
+</p>
+
+<h2 align="center">GitHub Activity</h2>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=arya-ayyappa-halambi&theme=github-dark&mode=dark" alt="GitHub stats" />
 </p>
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=arya-ayyappa-halambi&theme=github-dark&mode=dark" alt="arya-ayyappa-halambi's Activity Graph" />
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=arya-ayyappa-halambi&theme=github-dark&mode=dark" alt="Contribution activity" />
 </p>
 
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="Flask" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## AI, Machine Learning & Computer Vision
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-Learn" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" width="48" height="48" style="margin: 4px;" /></p>
-<p align="center"><sub>Also: YOLO · ONNX · Roboflow · Tesseract OCR · Llama-3 · Google OR-Tools</sub></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /></p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/arya-ayyappa-halambi" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:aryaayyappahalambi@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<p align="center"><sub>H R Arya Ayyappa Halambi · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=arya-ayyappa-halambi">GitSkins</a></sub></p>
+<p align="center"><sub><a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=arya-ayyappa-halambi">GitSkins</a></sub></p>
