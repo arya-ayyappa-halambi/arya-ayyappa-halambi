@@ -14,7 +14,7 @@
   <a href="https://campus-asthra-v2.netlify.app"><img src="https://img.shields.io/badge/Live_Prototype-CampusAsthra-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="CampusAsthra" /></a>
 </p>
 
-<p align="center">Builds full-stack, AI-based and computer-vision applications for academic and civic problems.</p>
+<p align="center">Builds full-stack, AI-based and computer-vision applications.</p>
 
 <table align="center">
   <tr>
@@ -126,5 +126,3 @@ Personal Project · 2025
 <p align="center">
   <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=arya-ayyappa-halambi&theme=github-dark&mode=dark" alt="Contribution activity" />
 </p>
-
-<p align="center"><sub><a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=arya-ayyappa-halambi">GitSkins</a></sub></p>
