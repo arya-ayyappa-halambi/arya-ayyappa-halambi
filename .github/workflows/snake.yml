@@ -48,9 +48,11 @@ jobs:
               issues { totalCount }
               contributionsCollection {
                 totalCommitContributions
-                contributionCalendar { totalContributions }
+                contributionCalendar {
+                  totalContributions
+                  weeks { contributionDays { contributionCount } }
+                }
               }
-              repositoriesContributedTo(first: 1, contributionTypes: [COMMIT, PULL_REQUEST, ISSUE, REPOSITORY]) { totalCount }
             }
           }
           """
@@ -69,6 +71,7 @@ jobs:
           nodes = u["ownRepos"]["nodes"]
           stars = sum(n["stargazerCount"] for n in nodes)
           cc = u["contributionsCollection"]
+          active_days = sum(1 for w in cc["contributionCalendar"]["weeks"] for d in w["contributionDays"] if d["contributionCount"] > 0)
           tiles = [
               (cc["contributionCalendar"]["totalContributions"], "Contributions, last year"),
               (cc["totalCommitContributions"], "Commits, last year"),
@@ -76,7 +79,7 @@ jobs:
               (u["issues"]["totalCount"], "Issues"),
               (stars, "Stars earned"),
               (u["allRepos"]["totalCount"], "Public repositories"),
-              (u["repositoriesContributedTo"]["totalCount"], "Repositories contributed to"),
+              (active_days, "Active days, last year"),
               (u["followers"]["totalCount"], "Followers"),
           ]
 
