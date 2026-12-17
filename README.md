@@ -123,6 +123,7 @@ flowchart LR
 </p>
 
 <h2 align="center" id="activity">Activity</h2>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arya-ayyappa-halambi/arya-ayyappa-halambi/output/github-contribution-grid-snake-dark.svg" />
@@ -131,7 +132,22 @@ flowchart LR
   </picture>
 </p>
 
+<p align="center"><b>GitHub Achievements</b></p>
+<p align="center">
+  <a href="https://github.com/arya-ayyappa-halambi?tab=achievements"><img src="https://img.shields.io/badge/Pull_Shark-x2-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark x2" /></a>
+  <a href="https://github.com/arya-ayyappa-halambi?tab=achievements"><img src="https://img.shields.io/badge/Quickdraw-earned-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="Quickdraw" /></a>
+  <a href="https://github.com/arya-ayyappa-halambi?tab=achievements"><img src="https://img.shields.io/badge/YOLO-earned-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="YOLO" /></a>
+</p>
+
 <p align="center">
   <a href="https://github.com/arya-ayyappa-halambi?tab=followers"><img src="https://img.shields.io/github/followers/arya-ayyappa-halambi?label=Followers&style=flat-square&logo=github&logoColor=white&color=1F2937" alt="GitHub followers" /></a>
   <img src="https://komarev.com/ghpvc/?username=arya-ayyappa-halambi&label=Profile+views&color=1d4ed8&style=flat-square" alt="Profile views" />
+</p>
+
+<h2 align="center" id="connect">Connect</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/arya-ayyappa-halambi"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:aryaayyappahalambi@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://campus-asthra-v2.netlify.app"><img src="https://img.shields.io/badge/Live_Prototype-CampusAsthra-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="CampusAsthra" /></a>
 </p>
