@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Update profile visuals
 
 on:
   schedule:
@@ -16,14 +16,126 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: Platane/snk/svg-only@v3
+      - name: Contribution snake
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=#f59e0b&color_dots=#e2e8f0,#bfdbfe,#60a5fa,#2563eb,#1e3a8a
             dist/github-contribution-grid-snake-dark.svg?color_snake=#fbbf24&color_dots=#1e293b,#1e40af,#2563eb,#38bdf8,#bae6fd
 
-      - uses: crazy-max/ghaction-github-pages@v3.1.0
+      - name: GitHub statistics card
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, datetime
+          from collections import Counter
+          from xml.sax.saxutils import escape
+
+          TOKEN = os.environ["GH_TOKEN"]
+          LOGIN = os.environ["GITHUB_REPOSITORY_OWNER"]
+
+          QUERY = """
+          query($login: String!) {
+            user(login: $login) {
+              followers { totalCount }
+              allRepos: repositories(ownerAffiliation: OWNER, privacy: PUBLIC) { totalCount }
+              ownRepos: repositories(ownerAffiliation: OWNER, privacy: PUBLIC, isFork: false, first: 100) {
+                nodes { stargazerCount primaryLanguage { name color } }
+              }
+              pullRequests { totalCount }
+              issues { totalCount }
+              contributionsCollection {
+                totalCommitContributions
+                contributionCalendar { totalContributions }
+              }
+              repositoriesContributedTo(first: 1, contributionTypes: [COMMIT, PULL_REQUEST, ISSUE, REPOSITORY]) { totalCount }
+            }
+          }
+          """
+
+          req = urllib.request.Request(
+              "https://api.github.com/graphql",
+              data=json.dumps({"query": QUERY, "variables": {"login": LOGIN}}).encode(),
+              headers={"Authorization": "bearer " + TOKEN, "Content-Type": "application/json", "User-Agent": "profile-stats"},
+          )
+          with urllib.request.urlopen(req) as resp:
+              payload = json.load(resp)
+          if "errors" in payload:
+              raise SystemExit("GitHub API error: " + json.dumps(payload["errors"]))
+          u = payload["data"]["user"]
+
+          nodes = u["ownRepos"]["nodes"]
+          stars = sum(n["stargazerCount"] for n in nodes)
+          cc = u["contributionsCollection"]
+          tiles = [
+              (cc["contributionCalendar"]["totalContributions"], "Contributions, last year"),
+              (cc["totalCommitContributions"], "Commits, last year"),
+              (u["pullRequests"]["totalCount"], "Pull requests"),
+              (u["issues"]["totalCount"], "Issues"),
+              (stars, "Stars earned"),
+              (u["allRepos"]["totalCount"], "Public repositories"),
+              (u["repositoriesContributedTo"]["totalCount"], "Repositories contributed to"),
+              (u["followers"]["totalCount"], "Followers"),
+          ]
+
+          langs = Counter()
+          colors = {}
+          for n in nodes:
+              pl = n["primaryLanguage"]
+              if pl:
+                  langs[pl["name"]] += 1
+                  colors[pl["name"]] = pl["color"] or "#64748b"
+          total = sum(langs.values())
+          top = langs.most_common(5)
+
+          W, H = 900, 350
+          FONT = "'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif"
+          out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="GitHub statistics for {escape(LOGIN)}">',
+                 f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="16" fill="#0d1117" stroke="#1f2937" stroke-width="2"/>',
+                 f'<g font-family="{FONT}">',
+                 f'<text x="48" y="48" font-size="20" font-weight="700" fill="#f1f5f9">GitHub Statistics</text>',
+                 f'<text x="{W-48}" y="48" font-size="13" fill="#64748b" text-anchor="end">@{escape(LOGIN)}</text>']
+
+          tw, th, gap = 192, 78, 12
+          for i, (value, label) in enumerate(tiles):
+              x = 48 + (i % 4) * (tw + gap)
+              y = 68 + (i // 4) * (th + gap)
+              out += [f'<rect x="{x}" y="{y}" width="{tw}" height="{th}" rx="12" fill="#111827" stroke="#1e293b"/>',
+                      f'<rect x="{x}" y="{y+14}" width="3" height="{th-28}" rx="1.5" fill="#2563eb"/>',
+                      f'<text x="{x+18}" y="{y+40}" font-size="26" font-weight="700" fill="#60a5fa">{value:,}</text>',
+                      f'<text x="{x+18}" y="{y+62}" font-size="12" fill="#94a3b8">{escape(label)}</text>']
+
+          if total:
+              out.append(f'<text x="48" y="272" font-size="13" fill="#94a3b8">Top languages, by public repositories</text>')
+              bx, bw, by = 48, 804, 284
+              out.append(f'<clipPath id="bar"><rect x="{bx}" y="{by}" width="{bw}" height="10" rx="5"/></clipPath><g clip-path="url(#bar)">')
+              x = bx
+              shown = sum(c for _, c in top)
+              for name, c in top:
+                  w = bw * c / shown
+                  out.append(f'<rect x="{x:.1f}" y="{by}" width="{w:.1f}" height="10" fill="{colors[name]}"/>')
+                  x += w
+              out.append('</g>')
+              lx = 48
+              for name, c in top:
+                  pct = round(100 * c / total)
+                  out += [f'<circle cx="{lx+5}" cy="321" r="5" fill="{colors[name]}"/>',
+                          f'<text x="{lx+16}" y="325" font-size="12" fill="#cbd5e1">{escape(name)} {pct}%</text>']
+                  lx += 16 + 8 * len(f"{name} {pct}%") + 22
+
+          stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%d %b %Y")
+          out += [f'<text x="{W-48}" y="{H-14}" font-size="11" fill="#475569" text-anchor="end">Updated {stamp} (UTC)</text>', '</g></svg>']
+
+          os.makedirs("dist", exist_ok=True)
+          with open("dist/github-stats.svg", "w", encoding="utf-8") as f:
+              f.write("\n".join(out))
+          print("wrote dist/github-stats.svg", [t[0] for t in tiles])
+          PY
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
