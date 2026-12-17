@@ -125,7 +125,7 @@ flowchart LR
 <h2 align="center" id="activity">Activity</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/arya-ayyappa-halambi/arya-ayyappa-halambi/output/github-stats.svg" alt="GitHub statistics" width="100%" />
+  <img src="https://raw.githubusercontent.com/arya-ayyappa-halambi/arya-ayyappa-halambi/output/github-stats.svg?v=2" alt="GitHub statistics" width="100%" />
 </p>
 
 <p align="center">
