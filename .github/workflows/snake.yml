@@ -40,8 +40,8 @@ jobs:
           query($login: String!) {
             user(login: $login) {
               followers { totalCount }
-              allRepos: repositories(ownerAffiliation: OWNER, privacy: PUBLIC) { totalCount }
-              ownRepos: repositories(ownerAffiliation: OWNER, privacy: PUBLIC, isFork: false, first: 100) {
+              allRepos: repositories(ownerAffiliations: [OWNER], privacy: PUBLIC) { totalCount }
+              ownRepos: repositories(ownerAffiliations: [OWNER], privacy: PUBLIC, isFork: false, first: 100) {
                 nodes { stargazerCount primaryLanguage { name color } }
               }
               pullRequests { totalCount }
