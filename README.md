@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/arya-ayyappa-halambi">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1200&color=60A5FA&center=true&vCenter=true&width=760&lines=Building+full-stack+and+AI-driven+applications;Co-developing+a+semester+coordination+system+for+the+CSE+Department;Mega+Hackathon+runner-up" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1200&color=60A5FA&center=true&vCenter=true&width=760&lines=Building+full-stack+and+AI-driven+applications;Delivered+a+semester+coordination+system+for+the+CSE+Department;Mega+Hackathon+runner-up" alt="Typing SVG" />
   </a>
 </p>
 
@@ -31,7 +31,7 @@
     <td>Full-stack development, applied AI and computer vision</td>
   </tr>
   <tr>
-    <td><b>Currently building</b></td>
+    <td><b>Latest project</b></td>
     <td>Supplementary & Summer Semester Coordination System for the CSE Department</td>
   </tr>
   <tr>
@@ -43,15 +43,16 @@
 <h2 align="center" id="projects">Projects</h2>
 
 ### Supplementary & Summer Semester Coordination System
-*Co-Developer · CSE Department, BMSCE · Team of 4 · Mentor: Dr. Priyanka Chandrashekhar Hiremath · 2026 – Ongoing*
+*Co-Developer · CSE Department, BMSCE · Team of 4 · Mentor: Dr. Priyanka Chandrashekhar Hiremath · 2026*
 
-<img src="https://img.shields.io/badge/Status-In_Active_Development-2563EB?style=flat-square" alt="In active development" />
-<img src="https://img.shields.io/badge/Review-Under_HOD_Review-1F2937?style=flat-square" alt="Under review by the CSE Heads of Department" />
+<img src="https://img.shields.io/badge/Status-Delivered-2563EB?style=flat-square" alt="Delivered" />
+<img src="https://img.shields.io/badge/Recognition-Letter_of_Acknowledgement-1F2937?style=flat-square" alt="Letter of Acknowledgement" />
 
-- Built a full-stack platform (FastAPI, SQLAlchemy, React, TypeScript, PostgreSQL/SQLite, Google OR-Tools) with role-based access control for 5 user roles.
+- Built a full-stack platform (FastAPI, SQLAlchemy, React, TypeScript, PostgreSQL/SQLite) with role-based access control for 5 user roles.
 - Designed a three-stage faculty allocation engine driven by preferences and teaching history, with audit-logged manual overrides.
-- Implemented clash-free timetabling, attendance and work-done verification, and PDF/DOCX/Excel report generation.
-- Presented to the CSE Heads of Department and under their review, with suggestions incorporated iteratively. Not yet in departmental use.
+- Implemented conflict-free timetable generation with automated rescheduling previews, attendance and work-done verification, and PDF/DOCX/Excel reports.
+- Automated parsing of BMSCE syllabus PDF/DOCX files for course equivalence pooling.
+- Presented to the CSE Heads of Department and delivered for departmental evaluation and active use; received a Letter of Acknowledgement from the Head of the Department.
 
 ```mermaid
 flowchart LR
@@ -119,7 +120,6 @@ flowchart LR
   <img src="https://img.shields.io/badge/Roboflow-1F2937?style=flat-square" alt="Roboflow" />
   <img src="https://img.shields.io/badge/Tesseract_OCR-1F2937?style=flat-square" alt="Tesseract OCR" />
   <img src="https://img.shields.io/badge/Llama--3-1F2937?style=flat-square" alt="Llama-3" />
-  <img src="https://img.shields.io/badge/Google_OR--Tools-1F2937?style=flat-square" alt="Google OR-Tools" />
 </p>
 
 <h2 align="center" id="activity">Activity</h2>
